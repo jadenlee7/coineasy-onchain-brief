@@ -1,3 +1,19 @@
+<p align="center">
+  <img src="docs/brand/coineasy-logo-oct.svg" alt="CoinEasy" width="280">
+</p>
+
+# CoinEasy Onchain Brief · 코인이지 온체인 브리프
+
+**한국어** · **English**
+
+한국 커뮤니티를 위한 온체인 리서치 설명입니다. Nansen research explained for Korean communities.
+
+Nansen research explained for Korean communities, with runnable bilingual observations and honest missing-data handling.
+
+[웹사이트](https://www.coineasy.xyz/) · [인사이트](https://insights.coineasy.xyz/) · [배우기](https://learn.coineasy.xyz/) · [X](https://x.com/Coiniseasy) · [텔레그램](https://t.me/coiniseasy) · [YouTube](https://www.youtube.com/@CoinEasy)
+
+---
+
 # New: CoinEasy Onchain Research
 
 Start with the [three-step research walkthrough](research/README.md): KRW trading attention → exact token address and distinct Nansen cohorts → changes supported by scheduled observations. It includes the three production research modules, 124 offline tests, and an explicit five-request live CLI.
